@@ -100,5 +100,5 @@ Open to collaborating on **agent tooling**, **small-business software** (POS, tr
 > *Real tools for real work — built from a barber chair in Indonesia.*
 
 <!--START_SECTION:last_updated-->
-<p align="center"><sub>Last updated: 2026-11-30</sub></p>
+<p align="center"><sub>Last updated: 2026-12-02</sub></p>
 <!--END_SECTION:last_updated-->
