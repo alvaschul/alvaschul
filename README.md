@@ -29,7 +29,7 @@ I'm a barber in Indonesia — and I build software around the craft: an offline-
 |---|---|---|
 | [**barbershop.github.io**](https://github.com/alvaschul/barbershop.github.io) | **Barbershop POS** — offline-first point of sale: cashier, services, daily/weekly reports, settings. Live at [alvaschul.github.io/barbershop.github.io](https://alvaschul.github.io/barbershop.github.io/) | React 18, TypeScript, Vite, IndexedDB, Cloudflare D1 |
 | [**alvaagent**](https://github.com/alvaschul/alvaagent) | On-device AI agent harness for Android/Termux | Python |
-| [**termux-video-tools**](https://github.com/alvaschul/termux-video-tools) | Video processing tools for a phone-first workflow | Python |
+| [**aio-downloader**](https://github.com/alvaschul/aio-downloader) | **AIO Downloader** — all-in-one video downloader powered by yt-dlp (YouTube, TikTok, 1,000+ sites): Flask server that downloads videos and uploads them to Google Drive | Python |
 | [**hf-space-crypto-portfolio**](https://github.com/alvaschul/hf-space-crypto-portfolio) | Crypto portfolio tracker hosted as a Hugging Face Space | HTML, JavaScript |
 | [**badboy-barber-cloudflare**](https://github.com/alvaschul/badboy-barber-cloudflare) | POS + reporting variant running on Cloudflare | HTML |
 | [**alvaschul.github.io**](https://github.com/alvaschul/alvaschul.github.io) | Personal site | GitHub Pages |
