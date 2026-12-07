@@ -79,11 +79,11 @@ I'm a barber in Indonesia — and I build software around the craft: an offline-
 ## 🔔 Recent Activity
 
 <!--START_SECTION:recent_activity-->
-- [alvaschul/makefun-tiny-chess-01](https://github.com/alvaschul/makefun-tiny-chess-01) &mdash; PushEvent _2026-11-21_
-- [alvaschul/makefun-mend](https://github.com/alvaschul/makefun-mend) &mdash; PushEvent _2026-11-22_
-- [alvaschul/makefun-tiny-chess-01](https://github.com/alvaschul/makefun-tiny-chess-01) &mdash; PushEvent _2026-11-21_
-- [alvaschul/makefun-bring-the-humans-03](https://github.com/alvaschul/makefun-bring-the-humans-03) &mdash; PushEvent _2026-11-22_
-- [alvaschul/makefun-gta6-trophy-guide-01](https://github.com/alvaschul/makefun-gta6-trophy-guide-01) &mdash; PushEvent _2026-11-20_
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
 <!--END_SECTION:recent_activity-->
 
 ---
@@ -100,5 +100,5 @@ Open to collaborating on **agent tooling**, **small-business software** (POS, tr
 > *Real tools for real work — built from a barber chair in Indonesia.*
 
 <!--START_SECTION:last_updated-->
-<p align="center"><sub>Last updated: 2026-12-06</sub></p>
+<p align="center"><sub>Last updated: 2026-12-07</sub></p>
 <!--END_SECTION:last_updated-->
