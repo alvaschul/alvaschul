@@ -79,10 +79,10 @@ I'm a barber in Indonesia — and I build software around the craft: an offline-
 ## 🔔 Recent Activity
 
 <!--START_SECTION:recent_activity-->
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-08_
 - [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-07_
 - [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
 - [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-07_
-- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
 - [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-06_
 <!--END_SECTION:recent_activity-->
 
@@ -100,5 +100,5 @@ Open to collaborating on **agent tooling**, **small-business software** (POS, tr
 > *Real tools for real work — built from a barber chair in Indonesia.*
 
 <!--START_SECTION:last_updated-->
-<p align="center"><sub>Last updated: 2026-12-09</sub></p>
+<p align="center"><sub>Last updated: 2026-12-10</sub></p>
 <!--END_SECTION:last_updated-->
