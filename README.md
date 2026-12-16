@@ -79,11 +79,11 @@ I'm a barber in Indonesia — and I build software around the craft: an offline-
 ## 🔔 Recent Activity
 
 <!--START_SECTION:recent_activity-->
+- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-14_
+- [alvaschul/dash-phone](https://github.com/alvaschul/dash-phone) &mdash; PushEvent _2026-12-14_
+- [alvaschul/generalist-gaming-agent](https://github.com/alvaschul/generalist-gaming-agent) &mdash; PushEvent _2026-12-14_
 - [alvaschul/dash-phone](https://github.com/alvaschul/dash-phone) &mdash; CreateEvent _2026-12-13_
 - [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-11_
-- [alvaschul/dash-phone](https://github.com/alvaschul/dash-phone) &mdash; PushEvent _2026-12-13_
-- [alvaschul/aio-downloader](https://github.com/alvaschul/aio-downloader) &mdash; PushEvent _2026-12-11_
-- [alvaschul/generalist-gaming-agent](https://github.com/alvaschul/generalist-gaming-agent) &mdash; PushEvent _2026-12-12_
 <!--END_SECTION:recent_activity-->
 
 ---
@@ -100,5 +100,5 @@ Open to collaborating on **agent tooling**, **small-business software** (POS, tr
 > *Real tools for real work — built from a barber chair in Indonesia.*
 
 <!--START_SECTION:last_updated-->
-<p align="center"><sub>Last updated: 2026-12-15</sub></p>
+<p align="center"><sub>Last updated: 2026-12-16</sub></p>
 <!--END_SECTION:last_updated-->
