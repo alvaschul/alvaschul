@@ -94,5 +94,5 @@ Open to collaborating on **agent tooling**, **small-business software** (POS, tr
 > *Real tools for real work.*
 
 <!--START_SECTION:last_updated-->
-<p align="center"><sub>Last updated: 2026-12-25</sub></p>
+<p align="center"><sub>Last updated: 2026-12-26</sub></p>
 <!--END_SECTION:last_updated-->
